@@ -157,4 +157,11 @@ export const projects: Project[] = [
       "Public website for Tri-Omicron, UT Austin’s premier computer science fraternity.",
     githubUrl: "https://github.com/Tri-Omicron/website",
   },
+  {
+    slug: "upon-further-review",
+    title: "upon further review",
+    summary:
+      "Interactive college football rankings comparing four models with the AP and CFP polls.",
+    liveUrl: "https://upon-further-review.vercel.app/",
+  },
 ];
